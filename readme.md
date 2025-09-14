@@ -19,8 +19,7 @@ This project consists of two main services: **Apache NiFi** and **Apache Airflow
    ```bash
    cd nifi
    docker compose up -d
-   
-   localhost:
+   localhost:8443 is the port
 
 
 
@@ -29,5 +28,4 @@ This project consists of two main services: **Apache NiFi** and **Apache Airflow
    ```bash
    cd airflow
    docker compose up -d
-
    localhost:8080 is the port
